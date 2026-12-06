@@ -1,0 +1,10 @@
+# Default scanner reports and error logs
+ai-models-*.tsv
+*.errors.log
+
+# Optional local report directory
+reports/
+
+# OS metadata
+.DS_Store
+Thumbs.db
